@@ -181,6 +181,11 @@ study design considerations rather than assumed in advance.
 </figure>
 
 <figure>
+<img src="Cross_Sectional.png" alt="Figure 1: Cross Sectional Analysis at Baseline" />
+<figcaption aria-hidden="true">Cross Sectional Analysis at Baseline</figcaption>
+</figure>
+
+<figure>
 <img src="Regression_Model.png" alt="Table 2: Two-Way Fixed Effects Linear Regression" />
 <figcaption aria-hidden="true">Two-Way Fixed Effects Linear Regression</figcaption>
 </figure>

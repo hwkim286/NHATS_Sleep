@@ -182,10 +182,12 @@ Will follow.
 ### 4.4 Outputs
 
 <figure>
-<img src="Table5.png" alt="Table 5: Parameter estimates of the final unconditional growth model" />
+<img src="Table5.1.png" alt="Table 5: Fixed-effect estimates across sequential growth models" />
 </figure>
 
-The parameter estimates of the final unconditional growth model are presented in Table 5. Both the linear ($$\beta$$ = 0.2992, p < 0.001) and quadratic ($$\beta$$ = 0.0204, p < 0.001) terms of time were positive and statistically significant, indicating that functional disability increased over time and did so at an increasing rate. The estimated mean functional disability score at entry was 10.38 with an initial instantaneous rate of increase of 0.299 points per year. The estimated rate of increase in functional disability accelerated by approximately 0.0408 points per year squared.
+<figure>
+<img src="Table6.1.png" alt="Table 6: Fixed-effect estimates across sequential growth models-decomposed predictors" />
+</figure>
 
 
 

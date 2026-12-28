@@ -166,6 +166,9 @@ Following the exploratory analysis of functional disability trajectories, an unc
 <figure>
 <img src="Table3.png" alt="Table 3: Comparison of alternative functional forms of time in the unconditional growth model" />
 </figure>
+
+The comparison of alternative functional forms of time is presented in Table 3. Both the quadratic and natural cubic spline functions yielded substantially lower AIC and BIC values than the linear form. Although the natural cubic spline specification yielded the lowest AIC, the difference in AIC between the two models was small. The quadratic specification, however, yielded the lowest BIC, with a difference of 7.93. Given the comparable performance in terms of AIC, the stronger support from BIC, and the greater parsimony and interpretability of the quadratic specification, time was modeled as a quadratic function in subsequent analyses.
+
 ------------------------------------------------------------------------
 
 ## 6. References

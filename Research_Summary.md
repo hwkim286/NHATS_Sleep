@@ -163,6 +163,9 @@ Taken together, these findings suggest that participants with longer observation
 
 Following the exploratory analysis of functional disability trajectories, an unconditional growth model was developed to characterize the progression of functional disability as a function of time. Model development proceeded in three stages: determining the functional form of time, identifying an appropriate random-effects structure to account for between individual variability in disability trajectories, and evaluating model assumptions given the bounded and asymmetric distribution of functional disability scores. The resulting model served as the foundation for subsequent conditional growth models examining the longitudinal relationship between sleep characteristics and functional disability.
 
+<figure>
+<img src="Table3.png" alt="Table 3: Comparison of alternative functional forms of time in the unconditional growth model" />
+</figure>
 ------------------------------------------------------------------------
 
 ## 6. References

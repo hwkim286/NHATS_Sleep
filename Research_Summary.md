@@ -114,6 +114,7 @@ potential misspecification of the residual covariance structure. The resulting u
 
 ## 4. Results
 
+### 4.1 Descriptive Statistics
 <figure>
 <img src="Table 1.1.png" alt="Table 1: Demographic Characteristics" />
 <figcaption aria-hidden="true">Demographic Characteristics</figcaption>
@@ -133,20 +134,34 @@ The distribution of functional disability scores at baseline was substantially r
 <figcaption aria-hidden="true">Individual Trajectories</figcaption>
 </figure>
 
+The individual trajectories of functional disability among 100 randomly selected participants (Figure 3) illustrate considerable heterogeneity in both baseline functional status and subsequent changes in disability. While some participants maintained relatively stable levels of functional disability throughout their observed follow-up, others experienced substantial deterioration over a relatively short period. Changes were not unidirectional, as some participants exhibited periods of deterioration followed b improvement. These observations provided motivation for allowing both initial levels of disability and rates of change to vary across individuals through the inclusion of participant-specific random effects.
+
 <figure>
 <img src="mean_gill_trajectory.png" alt="Figure 4: Mean Functional Disability Trajectory" />
 <figcaption aria-hidden="true">Distribution of Functional Disability</figcaption>
 </figure>
 
+The observed mean functional disability score increased over the follow-up period (Figure 4). The increase did not appear to occur at a constant rate, suggesting that a model with only a linear term for time may not adequately capture the average trajectory of functional disability. Alternative functional forms of time were considered during the development of the unconditional growth model.
+
 <figure>
-<img src="follow_up_distribution" alt="Figure 5: Distribution of Follow Up Duration" />
-<figcaption aria-hidden="true">Distribution of Follow Up Duration</figcaption>
+<img src="mean_trajectory_by_follow_up.png" alt="Figure 5: Mean Functional Disability Trajectory by Follow Up Duration" />
+<figcaption aria-hidden="true">Mean Functional Disability Trajectory by Follow Up Duration</figcaption>
 </figure>
 
 <figure>
-<img src="mean_trajectory_by_follow_up.png" alt="Figure 6: Mean Functional Disability Trajectory by Follow Up Duration" />
-<figcaption aria-hidden="true">Mean Functional Disability Trajectory by Follow Up Duration</figcaption>
+<img src="Table 2.1.png" alt="Table 2: Baseline Characteristics Stratified by Number of Available Observations" />
+<figcaption aria-hidden="true">Baseline Characteristics Stratified by Number of Available Observations</figcaption>
 </figure>
+
+When the mean trajectories were stratified by total follow-up duration (Figure 5), differences emerged in both baseline levels of functional disability and subsequent rates of change. Participants with shorter observed follow-up periods tended to show greater functional disability than those with longer follow-up periods. This observation was further supported by the comparison of baseline characteristics stratified by the number of available observations (Table 2). The mean baseline functional disability score decreased from 11.14 (SD = 5.22) among participants with 1-3 observations to 8.59 (SD = 2.56) among those with 13-15 observations.
+
+Differences between these groups extended beyond functional disability. Participants with fewer observations tended to be older at baseline and exhibited a greater burden of adverse health characteristics. Particularly pronounced differences were observed in the prevalence of probably dementia (14.7% vs 1.0%) and frailty (25.8% vs 6.4%) between participants with 1-3 and 13-15 observations, respectively. Participants with fewer observations also reported somewhat more frequent sleep difficulties and sleep medication use at baseline.
+
+Taken together, these findings suggest that participants with longer observation histories have a comparatively healthier subset of the population. Considering that many of the participants with 1-3 observations were enrolled in waves 12 and 13, the observed differences in baseline health and functional status likely underestimate the extent of the differences between participants who remained in the study and those who left.
+
+### 4.2 Unconditional Growth Model
+
+Following the exploratory analysis of functional disability trajectories, an unconditional growth model was developed to characterize the progression of functional disability as a function of time. Model development proceeded in three stages: determining the functional form of time, identifying an appropriate random-effects structure to account for between individual variability in disability trajectories, and evaluating model assumptions given the bounded and asymmetric distribution of functional disability scores. The resulting model served as the foundation for subsequent conditional growth models examining the longitudinal relationship between sleep characteristics and functional disability.
 
 ------------------------------------------------------------------------
 

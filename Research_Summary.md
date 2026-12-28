@@ -169,6 +169,13 @@ Following the exploratory analysis of functional disability trajectories, an unc
 
 The comparison of alternative functional forms of time is presented in Table 3. Both the quadratic and natural cubic spline functions yielded substantially lower AIC and BIC values than the linear form. Although the natural cubic spline specification yielded the lowest AIC, the difference in AIC between the two models was small. The quadratic specification, however, yielded the lowest BIC, with a difference of 7.93. Given the comparable performance in terms of AIC, the stronger support from BIC, and the greater parsimony and interpretability of the quadratic specification, time was modeled as a quadratic function in subsequent analyses.
 
+<figure>
+<img src="Table4.1.png" alt="Table 4: Comparison of alternative alternative random-effects structure in the unconditional growth model" />
+</figure>
+
+Three alternative random-effects structures were compared to determine the extent to which individual trajectories of functional disability should be allowed to vary (Table 4). The inclusion of a random linear and quadratic slope showed the greatest improvement in both AIC and BIC. These findings were consistent with the considerable between individual heterogeneity in functional disability trajectories observed in figure 3. 
+
+
 ------------------------------------------------------------------------
 
 ## 6. References

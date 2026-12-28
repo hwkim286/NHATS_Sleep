@@ -85,7 +85,7 @@ with changes in functional disability over time. The specific objectives are as 
 
 ## 4. Methods
 
-### Data Source
+### 4.1 Data Source
 
 This project uses the National Health and Aging Trends Study (NHATS), a nationally representative longitudinal study of 
 Medicare beneficiaries aged 65 and older in the United States [[8]](#ref-8). Starting with Wave 1 in 2011, it has surveyed
@@ -108,39 +108,30 @@ history, and race / ethnicity.
 Official dataset documentation:
 <https://www.nhats.org/nhats/methods-documentation>
 
-------------------------------------------------------------------------
+### 4.2 Measures
 
-## 6. Research Interest & Direction
+Description of the variables used in the study will follow.
 
-My interest in this question comes from a broader interest in how
-everyday health experiences influence older adults’ ability to maintain
-independence.
+### 4.3 Statistical Framework
 
-### Study Design
+Linear mixed-effects models were employed within a multilevel growth modeling framework to investigate longitudinal changes in
+functional disability among older adults. This was to account for the longitudinal nature of the dataset, meaning the repeated 
+observations from the same participant were likely to be correlated, which violates the assumption of independence in conventional
+linear regression. Mixed-effects modeling accounts for this hierarchical data structure, in which repeated observations (Level 1) are
+nested within individual participants (Level 2).
 
-- **Design**: Longitudinal observational study\
-- **Study Population**: Self Respondents In Selected NHATS study rounds\
-- **Exposure of Interest**: Sleep difficulties\
-- **Primary Outcome**: Change in functional independence\
-- **Analytical Framework**: Longitudinal analysis of repeated
-  observations
+The inclusion of both fixed and random effects allows for the estimation of population-level trajectories of functional disability
+while accounting for individual variability in these trajectories. Furthermore, it accommodates for participants contributing varying
+numbers of observations at different time points.
 
-### Conceptual Framework
+First, the unconditional growth model was developed to characterize the underlying trajectory of functional disability over time before
+examining its associations with insomnia symptoms and sleep medication use. Although functional disability is expected to increase as individuals
+age, the rate at which disability worsens is unclear. Therefore, linear, quadratic, and natural cubic spline specifications of time were 
+evaluated to determine the functional form that best characterizes the observed trajectory of functional disability.
 
-The proposed conceptual framework examines the relationship between
-sleep difficulties and subsequent functional outcomes.
-
-This framework is intended to guide variable selection and hypothesis
-development. The analytical role of sleep medication use and other
-health characteristics will be evaluated through literature review and
-study design considerations rather than assumed in advance.
-
-### Schematic Diagram
-
-<figure>
-<img src="FlowChart.png" alt="Participants Included" />
-<figcaption aria-hidden="true">Participants Included</figcaption>
-</figure>
+The selected unconditional growth model was then evaluated through residual diagnostics to assess the appropriateness of the linear mixed-effects
+modeling framework. Given the bounded and discrete nature of the functional disability score, alternative transformations of the outcome were also considered. Participant-clustered robust standard errors were also evaluated to assess the sensitivity of the statistical inference to 
+potential misspecification of the residual covariance structure. The resulting unconditional growth model served as the foundation for the subsequent conditional growth models, in which insomnia symptom frequency, sleep medication use, and additional covariates were introduced to examine their associations with longitudinal changes in functional disability. 
 
 ------------------------------------------------------------------------
 

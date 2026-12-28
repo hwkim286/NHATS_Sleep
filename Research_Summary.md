@@ -175,6 +175,19 @@ The comparison of alternative functional forms of time is presented in Table 3. 
 
 Three alternative random-effects structures were compared to determine the extent to which individual trajectories of functional disability should be allowed to vary (Table 4). The inclusion of a random linear and quadratic slope showed the greatest improvement in both AIC and BIC. These findings were consistent with the considerable between individual heterogeneity in functional disability trajectories observed in figure 3. 
 
+### 4.3 Model Diagnostics
+
+Will follow.
+
+### 4.4 Outputs
+
+<figure>
+<img src="Table5.png" alt="Table 5: Parameter estimates of the final unconditional growth model" />
+</figure>
+
+The parameter estimates of the final unconditional growth model are presented in Table 5. Both the linear ($$\beta$$ = 0.2992, p < 0.001) and quadratic ($$\beta$$ = 0.0204, p < 0.001) terms of time were positive and statistically significant, indicating that functional disability increased over time and did so at an increasing rate. The estimated mean functional disability score at entry was 10.38 with an initial instantaneous rate of increase of 0.299 points per year. The estimated rate of increase in functional disability accelerated by approximately 0.0408 points per year squared.
+
+
 
 ------------------------------------------------------------------------
 

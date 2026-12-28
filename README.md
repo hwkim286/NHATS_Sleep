@@ -101,7 +101,7 @@ An additional 1,072 observations were removed due to missing baseline characteri
 history, and race / ethnicity. 
 
 <figure>
-<img src="FlowChart.png" alt="Participants Included" />
+<img src="FlowChart.001.png" alt="Figure 1." />
 <figcaption aria-hidden="true">Participants Included</figcaption>
 </figure>
 

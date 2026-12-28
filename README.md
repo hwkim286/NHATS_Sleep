@@ -138,29 +138,11 @@ potential misspecification of the residual covariance structure. The resulting u
 ## 5. Results
 
 <figure>
-<img src="Baseline_Characteristic.png" alt="Table 1: Demographic Characteristics" />
+<img src="Table 1.1.png" alt="Table 1: Demographic Characteristics" />
 <figcaption aria-hidden="true">Demographic Characteristics</figcaption>
 </figure>
 
-<figure>
-<img src="Cross_Sectional.png" alt="Figure 1: Cross Sectional Analysis at Baseline" />
-<figcaption aria-hidden="true">Cross Sectional Analysis at Baseline</figcaption>
-</figure>
 
-<figure>
-<img src="Regression_Model.png" alt="Table 2: Two-Way Fixed Effects Linear Regression" />
-<figcaption aria-hidden="true">Two-Way Fixed Effects Linear Regression</figcaption>
-</figure>
-
-<figure>
-<img src="Interaction.png" alt="Table 3: Sleep Medication Frequency as a Mediating Variable" />
-<figcaption aria-hidden="true">Sleep Medication Frequency as a Mediating Variable</figcaption>
-</figure>
-
-<figure>
-<img src="Sleep_Med.png" alt="Table 4: Association Between Sleep Medication Frequency and Disability Over Time" />
-<figcaption aria-hidden="true">Association Between Sleep Medication Frequency and Disability Over Time</figcaption>
-</figure>
 
 ------------------------------------------------------------------------
 

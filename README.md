@@ -142,7 +142,34 @@ potential misspecification of the residual covariance structure. The resulting u
 <figcaption aria-hidden="true">Demographic Characteristics</figcaption>
 </figure>
 
+Table 1 shows sample characteristics at baseline. Baseline refers to each participant's first eligible observation during the study period. Continuous variable are presented as unweighted means and standard deviations (SD), and categorical variables as unweighted frequencies and percentages. The mean disability score was 10.39 (SD 4.62), showing relatively low baseline disability given the score range of 7-28, consistent with the restriction to community-dwelling older adults. The mean baseline sleep difficulty and sleep medication frequency scores were 2.49 (SD = 1.09) and 1.82 (SD = 1.41). Over half of the participants reported subjective pain in the past month (54.9%).
 
+<figure>
+<img src="baseline_gill_distribution.png" alt="Figure 2: Baseline Distribution of Functional Disability" />
+<figcaption aria-hidden="true">Distribution of Functional Disability</figcaption>
+</figure>
+
+The distribution of functional disability scores at baseline was substantially right-skewed (Figure 2), with 26.9% of participants exhibiting the minimum functional disability score of 7 and 1.8% exhibiting a score of 9 or lower.
+
+<figure>
+<img src="individual_gill_trajectories.png" alt="Figure 3: Individual Functional Disability Trajectories" />
+<figcaption aria-hidden="true">Individual Trajectories</figcaption>
+</figure>
+
+<figure>
+<img src="mean_gill_trajectory.png" alt="Figure 4: Mean Functional Disability Trajectory" />
+<figcaption aria-hidden="true">Distribution of Functional Disability</figcaption>
+</figure>
+
+<figure>
+<img src="follow_up_distribution" alt="Figure 5: Distribution of Follow Up Duration" />
+<figcaption aria-hidden="true">Distribution of Follow Up Duration</figcaption>
+</figure>
+
+<figure>
+<img src="mean_trajectory_by_follow_up.png" alt="Figure 6: Mean Functional Disability Trajectory by Follow Up Duration" />
+<figcaption aria-hidden="true">Mean Functional Disability Trajectory by Follow Up Duration</figcaption>
+</figure>
 
 ------------------------------------------------------------------------
 

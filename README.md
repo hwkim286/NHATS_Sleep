@@ -135,7 +135,7 @@ potential misspecification of the residual covariance structure. The resulting u
 
 ------------------------------------------------------------------------
 
-## 7. Preliminary Results
+## 5. Results
 
 <figure>
 <img src="Baseline_Characteristic.png" alt="Table 1: Demographic Characteristics" />
